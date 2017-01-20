@@ -68,7 +68,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Sidosryhmä | Muuta
 ---|---
-[Käyttäjä1](Asiakprofiili 1) | Palvelun normaalikäyttäjä
+[Käyttäjä1](Asiakasprofiili 1) | Palvelun normaalikäyttäjä
 
 
 
